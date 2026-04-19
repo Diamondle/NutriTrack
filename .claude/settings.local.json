@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm install *)",
+      "Bash(brew install *)",
+      "Bash(code *)",
+      "Bash(open -a \"Visual Studio Code\" /Users/mymacbook/Downloads/nutritrack-supabase)",
+      "Bash(tar -xzf /tmp/supabase.tar.gz -C /tmp/)",
+      "Read(//private/tmp/**)"
+    ]
+  }
+}
